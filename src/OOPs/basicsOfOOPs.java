@@ -42,7 +42,7 @@ class Student{
 
 public class  basicsOfOOPs {
     public static void main(String[] args) {
-    Pen pen1=new Pen();//object name pen1 has by covention 1st char as small
+    Pen pen1=new Pen();//object name pen1 has by convention 1st char as small
     //here Pen() is type-1 constructor
     pen1.type="gel";
     pen1.color="black";
